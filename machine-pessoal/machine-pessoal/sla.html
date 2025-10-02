@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <link rel="stylesheet" href="style/styles.css">
+    <link rel="shortcut icon" href="imagens/logohomemaranha.png" type="image/x-icon">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spider-Machine</title>
+</head>
+
+<body>
+    <div class="container">
+
+        <img src="imagens/nomeMachine.png" alt="">
+
+
+        <input id="inputValue" type="text" placeholder="Digite o valor">
+
+
+        <select id="inputBase">
+            <option value="decimal">Decimal</option>
+            <option value="hexadecimal">Hexadecimal</option>
+            <option value="octal">Octal</option>
+            <option value="binario">Binário</option>
+        </select>
+
+        <h3>Converter para:</h3>
+
+        <div class="checkboxItems">
+            <label>
+                <input type="checkbox" id="convertDecimal"> 
+                Decimal
+            </label>
+            <label><input type="checkbox" id="convertHexadecimal"> Hexadecimal</label>
+            <label><input type="checkbox" id="convertOctal"> Octal</label>
+            <label><input type="checkbox" id="convertBinario"> Binário</label>
+        </div>
+
+        <div id="output"></div>
+        <button onclick="converter()">Converter</button>
+    </div>
+</body>
+
+</html>
+<script src="conversor.js"></script>
